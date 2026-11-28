@@ -2,6 +2,20 @@
 
 LegionRing 在 Windows 任务栏左端放置一个三圆环图标。程序用颜色显示联想拯救者笔记本的当前性能模式。
 
+## 界面预览
+
+菜单默认收起时，程序显示四档切换与常用功能。
+
+![收起菜单](docs/screenshots/menu-collapsed.png)
+
+你点「外观」后，程序展开右列；深色主题显示图标大小、圆角与十二主题。
+
+![展开外观（深色主题）](docs/screenshots/menu-expanded-dark.png)
+
+「清透」主题会透出桌面背景。
+
+![展开外观（清透主题）](docs/screenshots/menu-expanded-mist.png)
+
 ## 状态颜色
 
 | 状态 | 颜色 | 常见读回值 |
@@ -109,6 +123,10 @@ LegionRing 在 Windows 任务栏左端放置一个三圆环图标。程序用颜
 - 程序退出时最多等待 3 秒再强制结束。
 - 程序把整块 38 × 38 DIP 窗口作为点击热区。
 
+## 许可证
+
+本仓库采用 MIT 许可证；你查看 `LICENSE` 获取全文 (Choose a License, "MIT License")。MIT 许可证允许你使用、复制、修改、分发软件；你需要在副本中保留版权与许可声明 (Choose a License, "MIT License")。
+
 ## 目录
 
 - `app.py`：入口。
@@ -116,7 +134,7 @@ LegionRing 在 Windows 任务栏左端放置一个三圆环图标。程序用颜
 - `tests/`：单元测试。
 - `build/`：图标、spec、语言包与中间产物。
 - `dist/`：onedir 构建产物。
-- `docs/`：设计文档。
+- `docs/`：设计文档与界面截图。
 - `installer.iss`：Inno Setup 脚本。
 
 ## 来源
@@ -125,4 +143,5 @@ LegionRing 在 Windows 任务栏左端放置一个三圆环图标。程序用颜
 
 ### Works Cited
 
-- LegionRing Project. “README.md.” 28 Nov. 2026, D:\WorkBuddyData\WorkBuddy\workspace\2026-11-07-19-06-08\legion-ring\README.md.
+- Choose a License. "MIT License." *Choose a License*, choosealicense.com/licenses/mit/. Accessed 28 Nov. 2026.
+- LegionRing Project. "README.md." 28 Nov. 2026, D:\WorkBuddyData\WorkBuddy\workspace\2026-11-07-19-06-08\legion-ring\README.md.
