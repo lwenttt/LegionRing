@@ -1,0 +1,20 @@
+{
+  "iconSize": 32,
+  "cycleOrder": [
+    "quiet",
+    "balanced",
+    "performance",
+    "custom"
+  ],
+  "modeValueMap": {
+    "1": "quiet",
+    "2": "balanced",
+    "3": "performance",
+    "4": "custom",
+    "255": "custom",
+    "224": "custom"
+  },
+  "modeSetValue": {},
+  "isCalibrated": false,
+  "pollIntervalMs": 1000
+}

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller work files and generated icon
+build/pyi/
+build/*.ico
+
+# Build outputs (dist/ is 3.7 GB on this machine)
+dist/
+
+# Preview and runtime artifacts
+_preview/
+*.log
+
+# Local secrets
+.env
+.env.*
+
+# OS junk
+Thumbs.db
+.DS_Store
