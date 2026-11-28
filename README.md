@@ -6,7 +6,7 @@
 
 程序直接读写 `root\WMI` 下的 `LENOVO_GAMEZONE_DATA`，不依赖 Legion Zone 常驻，不需要 Lenovo Legion Toolkit，也不做风扇曲线、超频或电源管理——只负责「看」和「切」。读取与写入都需要管理员权限。
 
-**收起形态**（默认主题 `dark`，墨绿面板）
+**收起形态**（默认主题 `dark`，筠绿面板）
 
 ![菜单收起形态](docs/screenshots/theme-dark-collapsed.png)
 
