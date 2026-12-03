@@ -21,13 +21,14 @@ Requires Windows 11, administrator rights, and a Legion machine that exposes the
 
 程序直接读写 `root\WMI` 下的 `LENOVO_GAMEZONE_DATA`，不依赖 Legion Zone 常驻，不需要 Lenovo Legion Toolkit，也不做风扇曲线、超频或电源管理——只负责「看」和「切」。读取与写入都需要管理员权限。
 
-**收起形态**（默认主题 `dark` 曜黑，真黑面板 `#08080A`）
+**收起形态**：面板固定 272×356 DIP。左为默认主题 `dark` 曜黑（真黑面板 `#08080A`），右为 `light` 叙白：
 
-![菜单收起形态](docs/screenshots/theme-dark-collapsed.png)
+<p>
+  <img src="docs/screenshots/collapsed-dark.png" alt="菜单收起形态（曜黑）" width="45%">
+  <img src="docs/screenshots/collapsed-light.png" alt="菜单收起形态（叙白）" width="45%">
+</p>
 
-**展开形态**（点「外观」后右列出现）
-
-![菜单展开形态](docs/screenshots/theme-dark-expanded.png)
+点「外观」后右列展开，图标大小、圆角与 12 套主题都在那里，见下文 [外观](#外观) 一节。
 
 ---
 
