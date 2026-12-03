@@ -120,6 +120,10 @@ Requires Windows 11, administrator rights, and a Legion machine that exposes the
 
 ## 外观
 
+点「外观」后右列展开，图标大小、圆角和主题三组设置都在这里：
+
+![外观子菜单展开态：图标大小滑杆、圆角滑杆与 12 套主题](docs/screenshots/appearance-expanded.png)
+
 ### 主题
 
 12 套，按 4 列 × 3 行网格排列；持久化键 `menuTheme` 写在运行期 `config.json`，默认 `dark`。
