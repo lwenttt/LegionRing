@@ -120,9 +120,12 @@ Requires Windows 11, administrator rights, and a Legion machine that exposes the
 
 ## 外观
 
-点「外观」后右列展开，图标大小、圆角和主题三组设置都在这里：
+点「外观」后右列展开，图标大小、圆角和主题三组设置都在这里。下面左为默认主题 `dark` 曜黑，右为 `light` 叙白：
 
-![外观子菜单展开态：图标大小滑杆、圆角滑杆与 12 套主题](docs/screenshots/appearance-expanded.png)
+<p>
+  <img src="docs/screenshots/appearance-expanded.png" alt="外观子菜单展开态（曜黑）：图标大小滑杆、圆角滑杆与 12 套主题" width="49%">
+  <img src="docs/screenshots/appearance-expanded-light.png" alt="外观子菜单展开态（叙白）：同一组设置的浅色版本" width="49%">
+</p>
 
 ### 主题
 
