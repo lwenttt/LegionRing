@@ -9,6 +9,8 @@
 
 LegionRing keeps a three-ring indicator at the left end of the Windows taskbar and colors it by the current Lenovo Legion performance mode — quiet (blue), balanced (white), performance (red), custom (purple), grey when unreadable.
 
+It is not about "you cannot see the mode": the power button already has a mode LED. The real gap is a laptop standing upright behind an external monitor — that LED faces away and Fn+Q is out of reach, so checking the mode means opening Legion Zone. LegionRing puts the same three-ring shape on the taskbar, colored per mode, and lets you switch without opening Legion Zone: double-click to cycle, right-click to pick a mode directly.
+
 It talks to `root\WMI` → `LENOVO_GAMEZONE_DATA` directly: no Legion Zone, no Lenovo Legion Toolkit, no fan curve or overclocking. Double-click the ring to cycle modes, right-click for a self-drawn menu with 12 themes, icon-size and corner sliders, per-mode cycle selection, free drag, autostart, calibration and fullscreen auto-hide.
 
 Requires Windows 11, administrator rights, and a Legion machine that exposes the `LENOVO_GAMEZONE_DATA` WMI class.
@@ -17,7 +19,11 @@ Requires Windows 11, administrator rights, and a Legion machine that exposes the
 
 </details>
 
-它解决的是一个很具体的缺口：Fn+Q 和 Legion Zone 都能改模式，但改完之后没有任何常驻反馈，想知道当前档位得自己打开控制面板或凭风扇声音猜。LegionRing 把档位变成任务栏上一个始终可见的颜色。
+它要解决的不是「看不到当前模式」——拯救者机身的开机键本来就有模式状态灯。真正的缺口出现在**笔记本立起来、外接显示器**的时候：机身朝外，状态灯落在视线之外，Fn+Q 也按不到，想知道当前档位只能去开 Legion Zone。
+
+LegionRing 把那个灯搬到任务栏上：三圆环的造型和缺口角度照着开机键的状态灯做，用颜色区分四个档位，抬眼就能确认当前是哪一档。双击按「循环档位」切到下一档，右键在菜单里直接点某一档，单击不响应（防误触）——不开 Legion Zone，也不用摸机身。有没有外接屏走的是同一条路径，它跟着任务栏走，任务栏在哪它就在哪。
+
+边界同样明确：读不到、无权限或正在校准时显灰环并禁用切档，不写入也不猜档位；全屏时跟任务栏一起隐藏；只认主屏；写入后 250 ms 回读，不一致退回原色，不显示一个假档位。
 
 程序直接读写 `root\WMI` 下的 `LENOVO_GAMEZONE_DATA`，不依赖 Legion Zone 常驻，不需要 Lenovo Legion Toolkit，也不做风扇曲线、超频或电源管理——只负责「看」和「切」。读取与写入都需要管理员权限。
 
